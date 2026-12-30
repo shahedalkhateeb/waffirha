@@ -1,0 +1,51 @@
+import 'package:flutter/widgets.dart';
+
+/// Lucide icons used in the design (assets/fonts/lucide.ttf).
+abstract final class AppIcons {
+  static const _family = 'Lucide';
+  static const shoppingBag = IconData(0xe15b, fontFamily: _family);
+  static const mapPin = IconData(0xe111, fontFamily: _family);
+  static const house = IconData(0xe0f5, fontFamily: _family);
+  static const search = IconData(0xe151, fontFamily: _family);
+  static const plus = IconData(0xe13d, fontFamily: _family);
+  static const messagesSquare = IconData(0xe40d, fontFamily: _family);
+  static const messageCircle = IconData(0xe116, fontFamily: _family);
+  static const circleUserRound = IconData(0xe462, fontFamily: _family);
+  static const userRound = IconData(0xe468, fontFamily: _family);
+  static const users = IconData(0xe1a4, fontFamily: _family);
+  static const arrowRight = IconData(0xe049, fontFamily: _family);
+  static const arrowLeft = IconData(0xe048, fontFamily: _family);
+  static const chevronLeft = IconData(0xe06e, fontFamily: _family);
+  static const printer = IconData(0xe141, fontFamily: _family);
+  static const clock = IconData(0xe087, fontFamily: _family);
+  static const store = IconData(0xe3e4, fontFamily: _family);
+  static const paperclip = IconData(0xe12d, fontFamily: _family);
+  static const fileText = IconData(0xe0cc, fontFamily: _family);
+  static const close = IconData(0xe1b2, fontFamily: _family);
+  static const circlePlus = IconData(0xe081, fontFamily: _family);
+  static const send = IconData(0xe152, fontFamily: _family);
+  static const check = IconData(0xe06c, fontFamily: _family);
+  static const checkCheck = IconData(0xe38e, fontFamily: _family);
+  static const package = IconData(0xe129, fontFamily: _family);
+  static const rotateCcw = IconData(0xe148, fontFamily: _family);
+  static const calendarDays = IconData(0xe2b9, fontFamily: _family);
+  static const calendarCheck = IconData(0xe2b7, fontFamily: _family);
+  static const shieldCheck = IconData(0xe1ff, fontFamily: _family);
+  static const smartphone = IconData(0xe163, fontFamily: _family);
+  static const batteryFull = IconData(0xe055, fontFamily: _family);
+  static const circleCheck = IconData(0xe226, fontFamily: _family);
+  static const tag = IconData(0xe17f, fontFamily: _family);
+  static const handshake = IconData(0xe5c0, fontFamily: _family);
+  static const info = IconData(0xe0f9, fontFamily: _family);
+  static const megaphone = IconData(0xe235, fontFamily: _family);
+  static const briefcase = IconData(0xe062, fontFamily: _family);
+  static const arrowUp = IconData(0xe04a, fontFamily: _family);
+  static const pencil = IconData(0xe1f9, fontFamily: _family);
+  static const mailOpen = IconData(0xe363, fontFamily: _family);
+  static const circleX = IconData(0xe084, fontFamily: _family);
+  static const drill = IconData(0xe58d, fontFamily: _family);
+  static const inbox = IconData(0xe0f7, fontFamily: _family);
+  static const receiptText = IconData(0xe5ac, fontFamily: _family);
+  static const squarePlus = IconData(0xe173, fontFamily: _family);
+  static const image = IconData(0xe0f6, fontFamily: _family);
+}

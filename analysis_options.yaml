@@ -1,0 +1,12 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Flutter 3.47+ is moving Material to the separate `material_ui` package and
+    # marks the old import as deprecated. It still works; migrate later at once
+    # with `dart fix --apply`, then remove this line.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
